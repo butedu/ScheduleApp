@@ -1,0 +1,226 @@
+[
+    {
+        "Ngày": "2024-11-01",
+        "Buổi": "Sáng",
+        "Phòng": "A105",
+        "Giám thị 1": "Huỳnh Thị Châu Lan",
+        "Giám thị 2": "Phạm Tuấn Khiêm",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-01",
+        "Buổi": "Chiều",
+        "Phòng": "A104",
+        "Giám thị 1": "Trần Đắc Tốt",
+        "Giám thị 2": "Đào Minh Châu",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-02",
+        "Buổi": "Sáng",
+        "Phòng": "A101",
+        "Giám thị 1": "Nguyễn Quốc Sử",
+        "Giám thị 2": "Phan Thị Ngọc Mai",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-02",
+        "Buổi": "Chiều",
+        "Phòng": "A101",
+        "Giám thị 1": "Trần Thanh Nhã",
+        "Giám thị 2": "Dương Thị Mộng Thùy",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-03",
+        "Buổi": "Sáng",
+        "Phòng": "A202",
+        "Giám thị 1": "Vũ Đức Thịnh",
+        "Giám thị 2": "Phùng Thế Bảo",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-03",
+        "Buổi": "Chiều",
+        "Phòng": "A101",
+        "Giám thị 1": "Đinh Thị Mận",
+        "Giám thị 2": "Nguyễn Văn Tùng",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-04",
+        "Buổi": "Sáng",
+        "Phòng": "A202",
+        "Giám thị 1": "Dương Thị Mộng Thùy",
+        "Giám thị 2": "Đào Minh Châu",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-04",
+        "Buổi": "Chiều",
+        "Phòng": "A202",
+        "Giám thị 1": "Huỳnh Thị Châu Lan",
+        "Giám thị 2": "Đinh Nguyễn Trọng Nghĩa",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-05",
+        "Buổi": "Sáng",
+        "Phòng": "A102",
+        "Giám thị 1": "Ngô Dương Hà",
+        "Giám thị 2": "Nguyễn Thị Định",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-05",
+        "Buổi": "Chiều",
+        "Phòng": "A204",
+        "Giám thị 1": "Phan Thị Ngọc Mai",
+        "Giám thị 2": "Trần Thị Vân Anh",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-06",
+        "Buổi": "Sáng",
+        "Phòng": "A103",
+        "Giám thị 1": "Trần Đắc Tốt",
+        "Giám thị 2": "Nguyễn Phương Hạc",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-06",
+        "Buổi": "Chiều",
+        "Phòng": "A106",
+        "Giám thị 1": "Đinh Huy Hoàng",
+        "Giám thị 2": "Nguyễn Quốc Sử",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-07",
+        "Buổi": "Sáng",
+        "Phòng": "A203",
+        "Giám thị 1": "Nguyễn Văn Tùng",
+        "Giám thị 2": "Trần Thanh Nhã",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-07",
+        "Buổi": "Chiều",
+        "Phòng": "A103",
+        "Giám thị 1": "Ngô Dương Hà",
+        "Giám thị 2": "Trần Như Ý",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-08",
+        "Buổi": "Sáng",
+        "Phòng": "A101",
+        "Giám thị 1": "Trần Văn Thọ",
+        "Giám thị 2": "Nguyễn Thị Hồng Thảo",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-08",
+        "Buổi": "Chiều",
+        "Phòng": "A106",
+        "Giám thị 1": "Nguyễn Thị Bích Ngân",
+        "Giám thị 2": "Ngô Dương Hà",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-09",
+        "Buổi": "Sáng",
+        "Phòng": "A203",
+        "Giám thị 1": "Nguyễn Văn Tùng",
+        "Giám thị 2": "Đinh Nguyễn Trọng Nghĩa",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-09",
+        "Buổi": "Chiều",
+        "Phòng": "A203",
+        "Giám thị 1": "Dương Thị Mộng Thùy",
+        "Giám thị 2": "Trần Văn Thọ",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-10",
+        "Buổi": "Sáng",
+        "Phòng": "A203",
+        "Giám thị 1": "Nguyễn Phương Hạc",
+        "Giám thị 2": "Trần Thị Vân Anh",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-10",
+        "Buổi": "Chiều",
+        "Phòng": "A204",
+        "Giám thị 1": "Trần Đắc Tốt",
+        "Giám thị 2": "Nguyễn Thị Thu Tâm",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-11",
+        "Buổi": "Sáng",
+        "Phòng": "A202",
+        "Giám thị 1": "Nguyễn Thị Hồng Thảo",
+        "Giám thị 2": "Đào Minh Châu",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-11",
+        "Buổi": "Chiều",
+        "Phòng": "A105",
+        "Giám thị 1": "Nguyễn Thế Hữu",
+        "Giám thị 2": "Nguyễn Thị Bích Ngân",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-12",
+        "Buổi": "Sáng",
+        "Phòng": "A201",
+        "Giám thị 1": "Lâm Thị Họa Mi",
+        "Giám thị 2": "Nguyễn Thị Hồng Thảo",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-12",
+        "Buổi": "Chiều",
+        "Phòng": "A204",
+        "Giám thị 1": "Nguyễn Thế Hữu",
+        "Giám thị 2": "Nguyễn Hồng Vũ",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-13",
+        "Buổi": "Sáng",
+        "Phòng": "A102",
+        "Giám thị 1": "Nguyễn Thị Định",
+        "Giám thị 2": "Nguyễn Thị Thùy Trang",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-13",
+        "Buổi": "Chiều",
+        "Phòng": "A104",
+        "Giám thị 1": "Đinh Huy Hoàng",
+        "Giám thị 2": "Phùng Thế Bảo",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-14",
+        "Buổi": "Sáng",
+        "Phòng": "A101",
+        "Giám thị 1": "Đinh Nguyễn Trọng Nghĩa",
+        "Giám thị 2": "Huỳnh Thị Châu Lan",
+        "Ghi chú": ""
+    },
+    {
+        "Ngày": "2024-11-14",
+        "Buổi": "Chiều",
+        "Phòng": "A102",
+        "Giám thị 1": "Nguyễn Thị Bích Ngân",
+        "Giám thị 2": "Đinh Thị Mận",
+        "Ghi chú": ""
+    }
+]
